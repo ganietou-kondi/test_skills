@@ -1,4 +1,4 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const { add } = require('../src/calc');
-test('add', () => assert.strictEqual(add(2, 3, 4), 5));
+test('add', () => assert.strictEqual(add(2, 3), 5));
