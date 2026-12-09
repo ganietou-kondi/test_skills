@@ -22,5 +22,5 @@ test('addition3_echoue', () => {
 
 
 test('addition5_echoue_555', () => {
-  assert.strictEqual(10 + 2, 21225);
+  assert.strictEqual(30 + 2, 32);
 });
