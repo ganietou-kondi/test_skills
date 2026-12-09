@@ -10,3 +10,9 @@ test('addition', () => {
 test('addition2', () => {
   assert.strictEqual(10 + 20, 30);
 });
+
+
+
+test('addition3_echoue', () => {
+  assert.strictEqual(10 + 2, 0);
+});
