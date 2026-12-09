@@ -14,5 +14,5 @@ test('addition2', () => {
 
 
 test('addition3_echoue', () => {
-  assert.strictEqual(10 + 2, 0);
+  assert.strictEqual(10 + 2, 12);
 });
