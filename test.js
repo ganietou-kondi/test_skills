@@ -8,5 +8,5 @@ test('addition', () => {
 
 
 test('addition2', () => {
-  assert.strictEqual(4 + 4, 8);
+  assert.strictEqual(10 + 20, 30);
 });
