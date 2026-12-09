@@ -16,3 +16,11 @@ test('addition2', () => {
 test('addition3_echoue', () => {
   assert.strictEqual(10 + 2, 12);
 });
+
+
+
+
+
+test('addition5_echoue_555', () => {
+  assert.strictEqual(30 + 2, 32);
+});
